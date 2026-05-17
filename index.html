@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fórmula 1 Para Todos</title>
+
+    <!-- 
+        Estilos CSS internos: define colores, tipografía, diseño de la página.
+        Se utilizan variables CSS para mantener consistencia y facilidad de cambio.
+    -->
+    <style>
+        :root{
+            --bg: #0b0c10;       /* Color de fondo principal */
+            --card: #16181d;     /* Fondo de los artículos */
+            --text: #e5e7eb;     /* Color principal del texto */
+            --muted: #a1a1aa;    /* Texto secundario o menos destacado */
+            --accent: #ff1e1e;   /* Color de acento / resaltado */
+            --nav: #111318;      /* Fondo de la barra de navegación */
+        }
+
+        * {
+            box-sizing: border-box; /* Incluye padding y borde en las dimensiones */
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Cabecera principal */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(90deg, #000, #1a1a1a);
+            border-bottom: 3px solid var(--accent);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+        }
+
+        /* Barra de navegación */
+        nav {
+            position: sticky;   /* Se queda fija al hacer scroll */
+            top: 0;
+            background: var(--nav);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px;
+            gap: 15px;
+            border-bottom: 1px solid #222;
+        }
+
+        nav a {
+            color: var(--text);
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            transition: 0.3s;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            background: var(--accent);
+            color: white;
+        }
+
+        /* Contenedor principal */
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* Artículos individuales */
+        article {
+            background: var(--card);
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            border-left: 4px solid var(--accent);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: var(--text);
+            border-bottom: 1px solid #2a2a2a;
+            padding-bottom: 8px;
+        }
+
+        p {
+            color: var(--muted);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 6px 0;
+            color: var(--text);
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            margin: 15px 0;
+            object-fit: cover;
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            background: #0a0a0a;
+            border-top: 1px solid #222;
+            color: var(--muted);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Cabecera con título del sitio -->
+<header>
+    <h1>Fórmula 1 para principiantes</h1>
+</header>
+
+<!-- Barra de navegación con enlaces a secciones -->
+<nav>
+    <a href="#basicos">¿Qué es la Fórmula 1?</a>
+    <a href="#carreras">Carreras</a>
+    <a href="#semana">Fin de semana</a>
+    <a href="#tecnologia">Tecnología</a>
+    <a href="#equipos">Equipos y pilotos</a>
+    <a href="#circuitos">Circuitos</a>
+</nav>
+
+<main>
+    <!-- Sección básica: introducción a la F1 -->
+    <article id="basicos">
+        <h2>¿Qué es la Fórmula 1?</h2>
+        <img src="https://t3.ftcdn.net/jpg/05/63/82/42/360_F_563824282_i8ajhyHFR7NUu9kvHWEj2BpPbn6yDB3N.jpg" alt="F1">
+        <p>La Fórmula 1 es la categoría más alta del automovilismo mundial, donde compiten equipos con monoplazas de alto rendimiento en circuitos alrededor del mundo.</p>
+
+        <p><strong>Características principales:</strong></p>
+        <ul>
+            <li>Velocidades superiores a 300 km/h</li>
+            <li>Equipos con tecnología avanzada</li>
+            <li>Competencia internacional</li>
+            <li>Alta estrategia deportiva</li>
+        </ul>
+    </article>
+
+    <!-- Sección sobre cómo son las carreras -->
+    <article id="carreras">
+        <h2>Carreras</h2>
+        <img src="https://hips.hearstapps.com/hmg-prod/images/start-of-the-f1-grand-prix-of-saudi-arabia-at-the-jeddah-news-photo-1648747241.jpg" alt="F1 basics">
+        <p>Estos elementos determinan el resultado de una carrera.</p>
+        <ul>
+            <li><strong>Pole position:</strong> primer lugar en la clasificación</li>
+            <li><strong>Paradas en boxes:</strong> cambio de neumáticos y ajustes técnicos</li>
+            <li><strong>Neumáticos:</strong> blandos, medios y duros</li>
+            <li><strong>DRS:</strong> sistema para facilitar adelantamientos</li>
+        </ul>
+    </article>
+
+    <!-- Sección sobre el fin de semana de carrera -->
+    <article id="semana">
+        <h2>¿Cómo funciona un fin de semana de carrera?</h2>
+        <img src="https://cdn-3.motorsport.com/images/amp/YK13lDw0/s6/lewis-hamilton-ferrari-george--3.jpg" alt="F1 weekend">
+        <ul>
+            <li><strong>Viernes:</strong> prácticas libres</li>
+            <li><strong>Sábado:</strong> clasificación</li>
+            <li><strong>Domingo:</strong> carrera principal</li>
+        </ul>
+        <p>El objetivo es completar la carrera en el menor tiempo posible con estrategia óptima.</p>
+    </article>
+
+    <!-- Sección sobre tecnología de los monoplazas -->
+    <article id="tecnologia">
+        <h2>Tecnología en la Fórmula 1</h2>
+        <img src="https://images.ecestaticos.com/BCWEqB45bzKSkjFY1znNnmPHqtY=/0x0:800x800/1200x675/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff43%2F841%2F8be%2Ff438418beb7a7a1bb3ba0c65e8b45f91.jpg" alt="F1 technology">
+        <ul>
+            <li>Motor híbrido V6 turbo</li>
+            <li>Aerodinámica avanzada</li>
+            <li>Sistemas de recuperación de energía (ERS)</li>
+            <li>Telemetría en tiempo real</li>
+        </ul>
+        <p>La F1 es una de las categorías más avanzadas tecnológicamente del deporte mundial.</p>
+    </article>
+
+    <!-- Sección sobre equipos y pilotos -->
+    <article id="equipos">
+        <h2>Equipos y pilotos</h2>
+        <img src="https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692f1bc173c11.jpeg" alt="F1 teams">
+        <p>En la Fórmula 1, la temporada 2026 está compuesta por 11 equipos y 22 pilotos en total en la parrilla oficial.</p>
+        <p>Cada equipo cuenta con 2 pilotos, y todos compiten durante la temporada sumando puntos para el Campeonato de Pilotos y el Campeonato de Constructores.</p>
+    </article>
+
+    <!-- Sección sobre los circuitos famosos -->
+    <article id="circuitos">
+        <h2>Circuitos famosos</h2>
+        <img src="https://dappermagazine.mx/wp-content/uploads/2024/03/sap-1024x576.jpg" alt="F1 circuits">
+        <p>Los circuitos son los trazados donde se disputan las carreras a lo largo de la temporada. Cada circuito tiene características únicas, como curvas rápidas, zonas técnicas o largas rectas.</p>
+        <p>En la temporada actual, el calendario suele contar con alrededor de 24 Grandes Premios, distribuidos en circuitos de todo el mundo.</p>
+    </article>
+
+</main>
+
+<!-- Pie de página con información adicional -->
+<footer>
+    <p>Introducción a la Fórmula 1 - 2026</p>
+</footer>
+
+</body>
+</html>
